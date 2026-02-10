@@ -1,0 +1,22 @@
+{
+  "name": "github-issue-summarizer",
+  "description": "Summarize a GitHub issue by fetching its title, status, category, participants, and discussion activity. Use when the user mentions a GitHub issue or wants to understand an issue without reading the full thread. Supports both public and private repos.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "repo": {
+        "type": "string",
+        "description": "The GitHub repository in 'owner/repo' format (e.g., 'facebook/react', 'microsoft/vscode')"
+      },
+      "issue_number": {
+        "type": "integer",
+        "description": "The issue number to summarize"
+      },
+      "github_token": {
+        "type": "string",
+        "description": "Optional GitHub personal access token for private repos or higher rate limits. Create one at github.com/settings/tokens"
+      }
+    },
+    "required": ["repo", "issue_number"]
+  }
+}
